@@ -325,10 +325,10 @@ outputs:
     requirements:
       host:
         - pip
-        - python
+        - python {{ python_min }}
         - flit-core
       run:
-        - python >=3.7
+        - python >={{ python_min }}
         - importlib_metadata
         - packaging
         - numpy >=1.16
